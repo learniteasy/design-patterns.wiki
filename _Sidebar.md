@@ -1,6 +1,6 @@
 * [Home](https://github.com/learniteasy/design-patterns/wiki/Home)
   * [Creational Pattern](https://github.com/learniteasy/design-patterns)
-    * [Singleton](https://github.com/learniteasy/design-patterns)
+    * [Singleton](https://github.com/learniteasy/design-patterns/tree/master/src/main/java/com/learniteasy/singleton)
     * [Factory Method](https://github.com/learniteasy/design-patterns)
     * [Abstract Factory](https://github.com/learniteasy/design-patterns)
     * [Builder](https://github.com/learniteasy/design-patterns)
