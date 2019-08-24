@@ -1,1 +1,2 @@
-![Image description](../../docs/design-pattern-logo.jpg)
+![Image description](../../blob/master/docs/design-pattern-logo.jpg)
+
