@@ -1,1 +1,1 @@
-@LearnitEasy
+@learniteasy
