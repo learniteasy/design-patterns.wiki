@@ -1,17 +1,14 @@
 <html lang="en">
    <head>
       <title>Bootstrap 4 Example</title>
+<script>
+function a(){alert('hi')}
+</script>
    </head>
    <body>
-      <div class="grid_system">
-         <div class="row">
-            <div class="col-sm-1">.col-sm-1</div>
-            <div class="col-sm-1">.col-sm-1</div>
-            <div class="col-sm-1">.col-sm-1</div>
-            <div class="col-sm-1">.col-sm-1</div>
-            <div class="col-sm-1">.col-sm-1</div>
-            <div class="col-sm-1">.col-sm-1</div>
-         </div>
-      </div>
+<ol>
+      <li><a onclick="a()">one</a></li>
+      <li>one</li>
+</ol>
    </body>
 </html>
