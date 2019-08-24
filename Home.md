@@ -1,1 +1,1 @@
-Welcome to the design-patterns wiki!
+![Image description](./docs/design-pattern-logo.jpg)
